@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TK Premium – Netflix, Spotify, YouTube giá rẻ</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
+<style>
+:root{--bg:#fbf7f2;--ink:#1d1a22;--mute:#6b6572;--card:#fff;--line:#e6dfd6;--acc:#e5173f;--acc-ink:#fff;--soft:#f3ebe1;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17141b;--ink:#f4eff7;--mute:#a59fae;--card:#211d27;--line:#342f3b;--soft:#2a2530}}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:20px;text-decoration:none}
+.logo b{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:var(--acc-ink);font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{padding:48px 0 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.08;margin:0 0 18px;font-weight:800;letter-spacing:-.02em}
+.hero p{color:var(--mute);font-size:18px;max-width:46ch;margin:0 0 26px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.stub{background:var(--card);border:1.5px dashed var(--ink);border-radius:20px;padding:26px;transform:rotate(1.6deg)}
+.stub small{color:var(--mute)}
+.stub .big{font-size:44px;font-weight:800;line-height:1.1;margin:6px 0}
+.stub .big span{font-size:16px;font-weight:500;color:var(--mute)}
+.stub ul{margin:14px 0 0;padding:0;list-style:none;border-top:1px dashed var(--line)}
+.stub li{padding:9px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:10px}
+h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 28px}
+section{padding:44px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.p.hot{border:2px solid var(--acc);border-radius:22px;position:relative}
+.tag{position:absolute;top:-12px;left:18px;background:var(--acc);color:var(--acc-ink);font-size:13px;font-weight:700;padding:2px 12px;border-radius:999px}
+.p h3{margin:0 0 4px;font-size:20px}
+.p .d{color:var(--mute);font-size:14px;margin:0 0 14px;flex:1}
+.price{font-size:26px;font-weight:800;margin:0 0 14px}
+.price span{font-size:14px;font-weight:500;color:var(--mute)}
+.p .btn{text-align:center}
+.band{background:var(--soft);border-radius:28px;padding:36px 28px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
+.why h3{margin:0 0 4px;font-size:17px}.why p{margin:0;color:var(--mute);font-size:15px}
+ol.steps{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+ol.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:700;margin-bottom:8px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-weight:500}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--mute);max-width:70ch}
+footer{padding:44px 0 60px;text-align:center}
+footer p{color:var(--mute);font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:24px}.stub{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+  <a class="logo" href="#top">TK<b>Premium</b></a>
+  <a class="btn" href="#lien-he">Nhắn Zalo</a>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Xem Netflix, nghe Spotify, giá chỉ bằng một ly trà sữa.</h1>
+    <p>Tài khoản premium dùng ngay trong 5 phút sau khi thanh toán. Lỗi là đổi, hết hạn là báo trước.</p>
+    <div class="row">
+      <a class="btn" href="#bang-gia">Xem bảng giá</a>
+      <a class="btn ghost" href="#hoi-dap">Câu hỏi thường gặp</a>
+    </div>
+  </div>
+  <aside class="stub" aria-label="Gói bán chạy">
+    <small>Gói bán chạy nhất</small>
+    <div class="big">Netflix 1 tháng</div>
+    <div class="big" style="color:var(--acc)">59.000đ <span>/ 1 màn hình</span></div>
+    <ul>
+      <li><span>Chất lượng</span><b>Full HD / 4K</b></li>
+      <li><span>Bảo hành</span><b>Suốt thời hạn</b></li>
+      <li><span>Giao tài khoản</span><b>~5 phút</b></li>
+    </ul>
+  </aside>
+</div>
+
+<section id="bang-gia">
+  <h2>Bảng giá</h2>
+  <p class="sub">Giá mẫu, bạn thay bằng giá thật của shop trong file.</p>
+  <div class="grid" id="products"></div>
+</section>
+
+<section>
+  <div class="band">
+    <h2>Vì sao mua ở đây</h2>
+    <p class="sub">Ba điều shop cam kết với mọi đơn.</p>
+    <div class="why">
+      <div><h3>Bảo hành đủ thời hạn</h3><p>Tài khoản lỗi hoặc bị đăng xuất, shop đổi hoặc cấp lại trong ngày.</p></div>
+      <div><h3>Giao nhanh</h3><p>Chuyển khoản xong, nhận thông tin đăng nhập qua Zalo trong khoảng 5 phút.</p></div>
+      <div><h3>Hỗ trợ tận nơi</h3><p>Không biết cài đặt? Shop hướng dẫn từng bước trên điện thoại, TV hoặc máy tính.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Cách đặt mua</h2>
+  <p class="sub">Bốn bước, không cần tạo tài khoản trên web.</p>
+  <ol class="steps">
+    <li><b>Chọn gói</b><br><span style="color:var(--mute)">Xem bảng giá và chọn dịch vụ bạn cần.</span></li>
+    <li><b>Nhắn shop</b><br><span style="color:var(--mute)">Bấm nút Mua, tin nhắn đã có sẵn tên gói.</span></li>
+    <li><b>Chuyển khoản</b><br><span style="color:var(--mute)">Shop gửi số tài khoản, bạn thanh toán.</span></li>
+    <li><b>Nhận tài khoản</b><br><span style="color:var(--mute)">Đăng nhập và dùng ngay.</span></li>
+  </ol>
+</section>
+
+<section id="hoi-dap">
+  <h2>Câu hỏi thường gặp</h2>
+  <p class="sub"></p>
+  <details><summary>Tài khoản dùng chung hay riêng?</summary><p>Mỗi gói ghi rõ là một màn hình (dùng chung tài khoản, có hồ sơ riêng) hay tài khoản riêng. Bạn xem mô tả ở từng gói trước khi mua.</p></details>
+  <details><summary>Nếu tài khoản bị lỗi thì sao?</summary><p>Nhắn shop qua Zalo kèm ảnh chụp lỗi. Shop xử lý hoặc đổi tài khoản mới trong thời gian bảo hành.</p></details>
+  <details><summary>Có được đổi mật khẩu hoặc email không?</summary><p>Với gói dùng chung, bạn không đổi thông tin đăng nhập để không ảnh hưởng người dùng khác. Gói tài khoản riêng thì được.</p></details>
+  <details><summary>Thanh toán bằng cách nào?</summary><p>Chuyển khoản ngân hàng hoặc ví MoMo. Shop gửi thông tin thanh toán khi bạn nhắn đặt hàng.</p></details>
+</section>
+</main>
+
+<footer id="lien-he">
+  <h2>Cần tư vấn? Nhắn shop</h2>
+  <p>Trả lời từ 8:00 đến 23:00 mỗi ngày.</p>
+  <a class="btn" id="zalo" href="https://zalo.me/0900000000" rel="noopener">Chat Zalo</a>
+  <p style="margin-top:28px">© 2026 TK Premium. Các tên thương hiệu thuộc về chủ sở hữu tương ứng; shop không liên kết với họ.</p>
+</footer>
+</div>
+
+<script>
+// Chỉnh sửa tại đây: tên, mô tả, giá, số Zalo
+var ZALO = "0900000000";
+var PRODUCTS = [
+  {n:"Netflix 1 màn hình", d:"Full HD, hồ sơ riêng, xem trên mọi thiết bị.", p:"59.000đ", u:"/ tháng", hot:true},
+  {n:"Netflix Premium 4K", d:"Chất lượng 4K, nhiều thiết bị cùng lúc.", p:"119.000đ", u:"/ tháng"},
+  {n:"Spotify Premium", d:"Nghe nhạc không quảng cáo, tải offline.", p:"35.000đ", u:"/ tháng"},
+  {n:"YouTube Premium", d:"Xem không quảng cáo, phát nền khi tắt màn hình.", p:"39.000đ", u:"/ tháng"},
+  {n:"Canva Pro", d:"Mở khóa toàn bộ mẫu thiết kế và công cụ Pro.", p:"29.000đ", u:"/ tháng"},
+  {n:"Gói khác", d:"Cần dịch vụ khác? Nhắn shop để hỏi giá.", p:"Liên hệ", u:""}
+];
+var box = document.getElementById("products");
+PRODUCTS.forEach(function(x){
+  var a = document.createElement("article");
+  a.className = "p" + (x.hot ? " hot" : "");
+  var msg = encodeURIComponent("Chào shop, mình muốn mua: " + x.n);
+  a.innerHTML = (x.hot ? '<span class="tag">Bán chạy</span>' : '') +
+    '<h3></h3><p class="d"></p><div class="price"></div>' +
+    '<a class="btn" rel="noopener">Mua gói này</a>';
+  a.querySelector("h3").textContent = x.n;
+  a.querySelector(".d").textContent = x.d;
+  a.querySelector(".price").innerHTML = x.p + (x.u ? ' <span>' + x.u + '</span>' : '');
+  a.querySelector(".btn").href = "https://zalo.me/" + ZALO + "?text=" + msg;
+  box.appendChild(a);
+});
+document.getElementById("zalo").href = "https://zalo.me/" + ZALO;
+</script>
+</body>
+</html>
